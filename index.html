@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUS Library System - Home</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <div class="animated-bg"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                AUS Library System
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="librarian.html">Librarian Portal</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="student.html">Student Portal</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <div class="container">
+            <!-- Hero Section -->
+            <div class="hero-section">
+                <h1 class="hero-title">Welcome to AUS Library System</h1>
+                <p class="hero-subtitle">Your complete solution for textbook retrieval and reviews</p>
+            </div>
+
+            <!-- Role Selection -->
+            <div class="role-selector">
+                <div class="role-card" onclick="window.location.href='librarian.html'">
+                    <i class="fas fa-user-tie"></i>
+                    <h3>Librarian Portal</h3>
+                    <p>Access the book retrieval system to help students find their course textbooks efficiently.</p>
+                    <button class="btn btn-custom">Access Portal</button>
+                </div>
+                <div class="role-card" onclick="window.location.href='student.html'">
+                    <i class="fas fa-user-graduate"></i>
+                    <h3>Student Portal</h3>
+                    <p>Browse textbook reviews and professor-specific tips for your courses.</p>
+                    <button class="btn btn-custom">Access Portal</button>
+                </div>
+            </div>
+
+            <!-- Statistics Section -->
+            <div class="row mt-5">
+                <div class="col-md-4 mb-3">
+                    <div class="stats-card">
+                        <i class="fas fa-book fa-2x mb-3" style="color: var(--primary-color);"></i>
+                        <div class="stats-number">2,500+</div>
+                        <p class="text-muted">Textbooks Available</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="stats-card">
+                        <i class="fas fa-star fa-2x mb-3" style="color: var(--secondary-color);"></i>
+                        <div class="stats-number">5,000+</div>
+                        <p class="text-muted">Student Reviews</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="stats-card">
+                        <i class="fas fa-graduation-cap fa-2x mb-3" style="color: var(--accent-color);"></i>
+                        <div class="stats-number">150+</div>
+                        <p class="text-muted">Courses Covered</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <h5>AUS Library System</h5>
+            <p>Textbook retrieval • Student reviews • Professor tips</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
